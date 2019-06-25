@@ -1,7 +1,7 @@
 Sitemap for Ratsinformationssystem
 
 
-- Startpage (homepage)
+- Startseite (homepage)
 - Karte & Themen (map & topics)
   - Themen (topics details)
     - Prozessverlauf (process sequence)
