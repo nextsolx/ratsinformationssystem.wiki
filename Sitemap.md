@@ -12,9 +12,7 @@ Sitemap for Ratsinformationssystem
 - Gremienübersicht (council overview)
   - Germiumdetailansicht (council details)
 
-https://www.lucidchart.com/publicSegments/view/9253a7e6-560e-4090-9a4d-aa274558ab30/image.jpeg
-
-<div style="width: 480px; height: 360px; margin: 10px; position: relative;"><iframe allowfullscreen frameborder="0" style="width:480px; height:360px" src="https://www.lucidchart.com/documents/embeddedchart/8e609db6-7f03-4bd3-9179-4b639b3aa84d" id="kZstpGmsgS~d"></iframe></div>
+https://www.lucidchart.com/publicSegments/view/dc05ea0e-e8f8-48fa-8a1a-33da8dcec5b6/image.jpeg
 
 
 
