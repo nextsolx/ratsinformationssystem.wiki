@@ -60,4 +60,4 @@ meta":
   
 | Method | URL | Description |
 |---|---|---|
-| GET | /meeting/{id} | Returns the configuration for the specific key.
+| GET | /meeting/{id} | Returns a specific meeting by id.
