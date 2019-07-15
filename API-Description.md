@@ -1,5 +1,4 @@
 ## Routes
- 
 ### Meetings 
   
 | Method | URL | Description |
@@ -15,8 +14,8 @@
     
 ```    
 data: 
-{
-      {
+  {
+    {
       "id": "281",
       "title": "4. Sitzung des Finanzausschusses",
       "dateFrom": "2019-03-05T19:00:00+01:00",
@@ -32,7 +31,26 @@ data:
         "district": "Beispieldistrikt",
         "description": "Rathaus der Beispielstadt, Ratshausplatz 1, 12345 Beispielstadt"
       }
-}
+    }
+  },
+links:
+  {
+    "first": "/?page=1",
+    "last": "/?page=17",
+    "prev": null,
+    "next": "/?page=2"
+  },
+meta": 
+  {
+    "current_page": 1,
+    "from": 1,
+    "last_page": 17,
+    "path": "/",
+    "per_page": 100,
+    "to": 100,
+    "total": 1685
+  }
+
 ```
 </details>
 
