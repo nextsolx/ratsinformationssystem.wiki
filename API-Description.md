@@ -61,3 +61,7 @@ meta":
 | Method | URL | Description |
 |---|---|---|
 | GET | /meeting/{id} | Returns a specific meeting by id.
+
+| Parameter | Rules |
+|---|---|
+| id | required
